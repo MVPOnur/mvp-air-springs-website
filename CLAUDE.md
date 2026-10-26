@@ -29,6 +29,7 @@ Static marketing site for MVP Air Springs (heavy-duty truck and trailer air spri
 - **About page:** `about.html`. The factory photo slot reads `photos.factory` in `js/config.js`.
 - **"Engineered for heavy-duty performance":** `assets/engineered-air-spring.webp` is Onur's own image (numbers and leaders included), with its background cut away; the list beside it uses his wording exactly.
 - **Live preview:** GitHub Pages serves `main` at https://mvponur.github.io/mvp-air-springs-website/ (keep all paths relative).
+- **mvpairsprings.com (cPanel):** Onur uploads a zip of the site files (html, css, js, assets, data) through cPanel File Manager. Test copy at `public_html/yeni` → mvpairsprings.com/yeni since 2026-10-26; the old WordPress site still runs at the root until his boss approves the switch. Send a fresh zip after each change.
 
 ## Checks before pushing
 1. Serve the site with `python3 -m http.server`.
