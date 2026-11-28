@@ -27,6 +27,7 @@
     { column: "upper_mount", label: "Upper mount" },
     { column: "lower_mount", label: "Lower mount" },
     { column: "air_inlet", label: "Air inlet" },
+    { column: "upc", label: "UPC / EAN" },
   ];
 
   /** Minimal RFC 4180 CSV parser: quoted fields, "" escapes, CRLF. */
